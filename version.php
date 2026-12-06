@@ -17,7 +17,7 @@
 /**
  * Library of functions for Collab Whiteboard.
  *
- * @package    mod_collabwhiteboard
+ * @package    local_quiztimersync
  * @author     Nexterday (https://github.com/Nexterday)
  * @copyright  2026 Nexterday
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
